@@ -1,0 +1,39 @@
+.navbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 32px; height: 60px;
+  background: rgba(7,12,20,0.88);
+  border-bottom: 1px solid rgba(6,239,212,0.08);
+  backdrop-filter: blur(20px);
+  position: sticky; top: 0; z-index: 200;
+  gap: 16px;
+}
+
+.navbar-brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; cursor: pointer; }
+.navbar-brand:hover .brand-name { color: #06efd4; }
+.navbar-brand { transition: opacity 0.15s; }
+
+.brand-logo { width: 34px; height: 34px; background: rgba(6,239,212,0.08); border: 1px solid rgba(6,239,212,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #06efd4; flex-shrink: 0; }
+.brand-name { font-family: 'Cabinet Grotesk', sans-serif; font-size: 15px; font-weight: 900; color: #eef2ff; letter-spacing: -0.3px; line-height: 1.1; transition: color 0.15s; }
+.brand-sub  { font-family: 'JetBrains Mono', monospace; font-size: 9.5px; color: #3a4f6a; letter-spacing: 0.5px; }
+
+.navbar-links { display: flex; gap: 2px; flex: 1; justify-content: center; }
+.nav-link { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 500; color: #6b82a0; text-decoration: none; transition: all 0.18s; font-family: 'Instrument Sans', sans-serif; }
+.nav-link svg { opacity: 0.6; transition: opacity 0.18s; }
+.nav-link:hover { color: #b8c8e0; background: rgba(255,255,255,0.04); }
+.nav-link:hover svg { opacity: 1; }
+.nav-link.active { color: #06efd4; background: rgba(6,239,212,0.08); border: 1px solid rgba(6,239,212,0.12); }
+.nav-link.active svg { opacity: 1; }
+
+.navbar-right { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+
+.client-chip { display: flex; align-items: center; gap: 10px; }
+.client-avatar { width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(135deg, #06efd4, #00a896); display: flex; align-items: center; justify-content: center; font-family: 'Cabinet Grotesk', sans-serif; font-size: 10px; font-weight: 900; color: #040609; letter-spacing: 0.5px; flex-shrink: 0; }
+.client-name { font-size: 12px; font-weight: 600; color: #b8c8e0; line-height: 1.2; font-family: 'Instrument Sans', sans-serif; }
+.client-id   { font-family: 'JetBrains Mono', monospace; font-size: 9.5px; color: #3a4f6a; }
+
+.nav-status { display: flex; align-items: center; gap: 5px; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; color: #3a4f6a; letter-spacing: 0.5px; }
+.status-dot { width: 5px; height: 5px; border-radius: 50%; background: #10f08a; box-shadow: 0 0 6px rgba(16,240,138,0.6); animation: statusPulse 2.5s ease-in-out infinite; }
+@keyframes statusPulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+
+.switch-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 8px; background: transparent; border: 1px solid rgba(255,255,255,0.09); color: #6b82a0; font-size: 12px; font-family: 'Instrument Sans', sans-serif; font-weight: 500; cursor: pointer; transition: all 0.18s; }
+.switch-btn:hover { border-color: rgba(6,239,212,0.25); color: #eef2ff; background: rgba(6,239,212,0.08); }
